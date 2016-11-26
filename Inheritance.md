@@ -49,9 +49,6 @@ local flightless = class {
 local bird = class (animal, winged) {}
 
 local emu = class (flightless, bird) {
-    Fly = function (this)
-        print("I can't fly, but I have " .. this.Wings .. " wings")
-    end;
     Species = "Emu";
 }
 ```
