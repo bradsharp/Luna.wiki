@@ -1,1 +1,1 @@
-A page about statics
+Static only has partial support
